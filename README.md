@@ -10,6 +10,8 @@ Aplicație nativă de macOS, construită în SwiftUI peste ImageIO și Core Grap
 
 Toate versiunile și manualele: [Releases](https://github.com/seotoolpro/imgconvert/releases)
 
+📖 Prezentare completă, ghid și noutăți: **[ImgConvert pe seotoolpro.ro](https://www.seotoolpro.ro/p/imgconvert.html)**
+
 ## 🎬 Video ImgConvert 1.4
 
 [![ImgConvert 1.4: tutorial video pe YouTube](https://img.youtube.com/vi/9_tq1Z5rlJU/maxresdefault.jpg)](https://youtu.be/9_tq1Z5rlJU)
@@ -51,6 +53,4 @@ macOS 14.6 Sonoma sau mai nou, pe Mac cu Apple Silicon sau Intel.
 
 ---
 
-Autor: Marius Surdu · [seotoolpro.ro](https://seotoolpro.ro) · [TikTok @seotoolpro.ro](https://www.tiktok.com/@seotoolpro.ro)
-
-📖 Prezentare completă, ghid și noutăți: **[ImgConvert pe seotoolpro.ro](https://www.seotoolpro.ro/p/imgconvert.html)**
+Autor: Marius Surdu · [seotoolpro.ro](https://www.seotoolpro.ro/) · [TikTok @seotoolpro.ro](https://www.tiktok.com/@seotoolpro.ro)
